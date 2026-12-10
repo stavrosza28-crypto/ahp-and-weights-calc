@@ -1,0 +1,8 @@
+# Αγνόηση δοκιμαστικών αναφορών εξόδου
+*report*.md
+outputs/
+
+# Προσωρινά αρχεία Python & VS Code
+__pycache__/
+*.pyc
+.vscode/
